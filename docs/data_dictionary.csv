@@ -1,1 +1,24 @@
-
+variable_name,data_type,description,unit,role
+system_id,string,Unique protein-ligand system identifier,NA,Identifier
+pdb_id,string,Experimental Protein Data Bank identifier,NA,Identifier
+ligand_id,string,Ligand instance identifier,NA,Identifier
+prediction_model,string,AI structure prediction method,NA,Metadata
+sample_id,string,Individual predicted pose identifier,NA,Identifier
+release_date,date,Experimental structure release date,NA,Metadata
+model_confidence,float,Model-reported confidence score,Model-specific,Predictor
+ligand_rmsd,float,Ligand deviation from experimental reference,Angstrom,Outcome measure
+lddt_pli,float,Local protein-ligand interaction accuracy,0-1,Secondary outcome measure
+incorrect_pose,integer,Binary indicator of ligand RMSD greater than 2 Angstrom,0 or 1,Target
+clash_count,integer,Number of detected steric clashes,Count,Predictor
+min_contact_distance,float,Minimum protein-ligand atomic distance,Angstrom,Predictor
+hbond_count,integer,Number of hydrogen bonds,Count,Predictor
+salt_bridge_count,integer,Number of salt bridges,Count,Predictor
+hydrophobic_count,integer,Number of hydrophobic contacts,Count,Predictor
+pi_stacking_count,integer,Number of aromatic stacking interactions,Count,Predictor
+mean_electrostatics,float,Estimated mean electrostatic interaction energy,kJ/mol,Proposed predictor
+mean_dispersion,float,Estimated mean dispersion interaction energy,kJ/mol,Proposed predictor
+mean_repulsion,float,Estimated mean repulsive interaction energy,kJ/mol,Proposed predictor
+mean_interaction_energy,float,Estimated mean total contact interaction energy,kJ/mol,Proposed predictor
+protein_group,string,Protein grouping identifier for validation,NA,Grouping variable
+ligand_scaffold,string,Ligand scaffold identifier for validation,NA,Grouping variable
+data_split,string,Assigned training validation or testing partition,NA,Metadata
