@@ -48,4 +48,3 @@ Large molecular structure files will be stored separately rather than committed 
 Dataset versions, download dates, preprocessing decisions, exclusions, and variable definitions will be documented throughout the research process.
 
 The preliminary data dictionary is available in `docs/data_dictionary.csv`.
-
